@@ -1,16 +1,29 @@
-## Hi there 👋
+<div align="center">
 
-<!--
-**AhmedAshraf3915/AhmedAshraf3915** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Ahmed Ashraf
 
-Here are some ideas to get you started:
+### Frontend Developer · React & JavaScript
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Building practical, responsive web experiences with clean, thoughtful interfaces.
+
+[GitHub](https://github.com/AhmedAshraf3915) · Mansoura, Egypt
+
+</div>
+
+---
+
+## Featured projects
+
+| Project | What it does | Links |
+| --- | --- | --- |
+| **Project Management App** | A responsive dashboard for organizing projects, tasks, and progress. | [Source](https://github.com/AhmedAshraf3915/Project-Management-App) |
+| **Investment Calculator** | Estimate investment growth from contributions, returns, and duration. | [Live demo](https://investment-calculator-beige-three.vercel.app) · [Source](https://github.com/AhmedAshraf3915/Investment-Calculator) |
+| **Tic-Tac-Toe** | A two-player game with editable player names, move history, and restart. | [Live demo](https://tic-toc-toe-vert.vercel.app) · [Source](https://github.com/AhmedAshraf3915/tic-toc-toe) |
+
+## Tools I use
+
+`JavaScript` · `React` · `HTML` · `CSS` · `Tailwind CSS` · `Vite`
+
+---
+
+Thanks for stopping by. Feel free to explore my repositories or connect with me here on GitHub.
