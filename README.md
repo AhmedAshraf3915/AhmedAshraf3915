@@ -6,7 +6,7 @@
 
 Building practical, responsive web experiences with clean, thoughtful interfaces.
 
-[GitHub](https://github.com/AhmedAshraf3915) · Mansoura, Egypt
+[GitHub](https://github.com/AhmedAshraf3915) · Cairo, Egypt
 
 </div>
 
